@@ -59,7 +59,7 @@ class MainActivity : Activity() {
         }
 
         // ----- header -----
-        root.addView(title("Isaac Launcher 0.1"))
+        root.addView(title("Isaac ModKit 0.1"))
         statusView = TextView(this).apply { text = "Готово." }
         root.addView(statusView)
 
